@@ -5,4 +5,4 @@ Disallow: /cms/
 Disallow: /_cms/
 Disallow: /*.md$
 
-Sitemap: https://pencuciansarangwalet.com/sitemap_index.xml
+Sitemap: https://pencuciansarangwalet.com/sitemap.xml
